@@ -22,7 +22,7 @@ from agent.tracing import get_langfuse
 
 # ---- settings you will measure in step 5 -------------------------------------------------------------
 MAX_STEPS = 12            # the most LLM calls in one turn, before the loop is stopped
-REPEAT_GUARD = True      # stop a tool call that already failed twice with the same arguments
+REPEAT_GUARD = False      # stop a tool call that already failed twice with the same arguments
 PROMPT_CACHING = True    # cache the system prompt and the tool definitions
 # -------------------------------------------------------------------------------------------------------
 
